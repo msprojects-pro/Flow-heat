@@ -1,0 +1,8 @@
+{
+  "name": "Flow Heat Plumbing & Heating Ltd",
+  "description": "Premium Gas Safe registered plumbing and heating services in the North West, UK. Boiler installations, repairs, and emergency call-outs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
